@@ -1,6 +1,6 @@
-import { ArrowUpRight, CalendarPlus, Clock, Download, MapPin } from 'lucide-react'
+import { ArrowUpRight, CalendarPlus, Clock, MapPin } from 'lucide-react'
 import { TBA, type EventDetails } from '../../config/wedding'
-import { calendarEventFor, downloadIcs, googleCalendarUrl } from '../../utils/calendar'
+import { calendarEventFor, googleCalendarUrl } from '../../utils/calendar'
 import { CornerFlourish, FrameCrest } from '../illustrations/Architecture'
 
 export type CardTheme = 'ivory' | 'haldi' | 'sangeet' | 'night'
@@ -146,9 +146,6 @@ export function EventCard({ event, theme = 'ivory', label, className = '' }: { e
               <a href={googleCalendarUrl(cal)} target="_blank" rel="noopener noreferrer" className={`${btnBase} ${t.btnPrimary}`}>
                 <CalendarPlus size={14} strokeWidth={1.5} aria-hidden="true" /> Add to Calendar
               </a>
-              <button type="button" onClick={() => downloadIcs(cal)} className={`${btnBase} ${t.btn}`}>
-                <Download size={14} strokeWidth={1.5} aria-hidden="true" /> Apple / Outlook
-              </button>
             </>
           )}
           {event.mapUrl && (

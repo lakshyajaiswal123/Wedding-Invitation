@@ -1,10 +1,10 @@
 import { useRef } from 'react'
-import { CalendarPlus, Download, MessageCircle } from 'lucide-react'
+import { CalendarPlus, MessageCircle } from 'lucide-react'
 import { TBA, wedding } from '../../config/wedding'
 import { useGsap } from '../../hooks/useGsap'
 import { gsap } from '../../lib/gsap'
 import { EASE, desktopParallax, drawPaths, fadeUp, promote } from '../../lib/motion'
-import { downloadIcs, googleCalendarUrl } from '../../utils/calendar'
+import { googleCalendarUrl } from '../../utils/calendar'
 import { whatsappShareUrl } from '../../utils/share'
 import { Particles } from '../common/Particles'
 import { CornerFlourish, FrameCrest } from '../illustrations/Architecture'
@@ -98,9 +98,6 @@ export function SaveTheDate() {
             <a href={googleCalendarUrl()} target="_blank" rel="noopener noreferrer" className={`${actionBtn} border-gold/60 bg-navy text-ivory hover:bg-midnight`}>
               <CalendarPlus size={15} strokeWidth={1.5} aria-hidden="true" /> Google Calendar
             </a>
-            <button type="button" onClick={() => downloadIcs()} className={`${actionBtn} border-gold/60 bg-floral text-navy hover:bg-ivory`}>
-              <Download size={15} strokeWidth={1.5} aria-hidden="true" /> Apple / Outlook (.ics)
-            </button>
             <a href={whatsappShareUrl()} target="_blank" rel="noopener noreferrer" className={`${actionBtn} border-forest/40 bg-floral text-forest hover:bg-[#eef3ea]`}>
               <MessageCircle size={15} strokeWidth={1.5} aria-hidden="true" /> Share on WhatsApp
             </a>
