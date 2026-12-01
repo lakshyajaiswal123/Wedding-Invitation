@@ -101,7 +101,7 @@ export function Hero({ opened }: { opened: boolean }) {
       </div>
 
       <div className="hs-content relative z-10 h-full">
-      <div className="hero-reveal hero-content flex h-full flex-col items-center justify-center px-6 pt-[14svh] text-center">
+      <div className="hero-reveal hero-content flex h-full flex-col items-center justify-center px-6 pt-[20svh] text-center sm:pt-[14svh]">
         <p className="hero-eyebrow eyebrow mb-[1.5svh] max-w-[13rem] leading-loose text-gold-deep sm:max-w-none">The Wedding Celebration of</p>
         <h1 className="flex flex-col items-center">
           <span className="sr-only">

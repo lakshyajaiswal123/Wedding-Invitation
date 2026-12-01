@@ -143,13 +143,13 @@ export const wedding = {
 
   music: {
     /**
-     * Path to a properly licensed instrumental (no vocals), e.g. a licensed
-     * "Din Shagna Da" instrumental placed at /public/music/wedding-instrumental.mp3.
+     * Path to a properly licensed recording, e.g. "Din Shagna Da" by
+     * Jasleen Royal and Neeraj Rajawat placed at /public/music/din-shagna-da.mpeg.
      * Leave as '' to use the built-in original ambient score (piano, flute and
      * strings, generated live in the browser and free of any licensing issues).
      */
-    src: '',
-    title: 'Wedding Instrumental',
+    src: '/music/din-shagna-da.mpeg',
+    title: 'Din Shagna Da — Jasleen Royal & Neeraj Rajawat',
     /** Target playback volume, 0–1. */
     volume: 0.55,
   },
