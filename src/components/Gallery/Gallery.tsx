@@ -62,10 +62,6 @@ export function Gallery() {
                       <PhotoFrame photo={photo} shape={l.shape} aspect={l.aspect} label={`Moment ${NUMERALS[i] ?? i + 1}`} sizes="(min-width: 1024px) 45vw, 90vw" />
                     </div>
                   </div>
-                  <span className="mt-3 flex items-center gap-3 font-sans text-[0.62rem] uppercase tracking-[0.3em] text-gold-deep">
-                    <span className="font-display text-base normal-case italic tracking-normal">{NUMERALS[i] ?? i + 1}</span>
-                    <span className="h-px w-8 bg-gold/50 transition-[width] duration-700 group-hover:w-14" />
-                  </span>
                 </button>
               </div>
             </li>
